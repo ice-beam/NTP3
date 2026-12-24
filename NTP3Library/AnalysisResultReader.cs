@@ -131,7 +131,7 @@ namespace NTP3
         public void WriteColumnsToStream(StreamWriter osw, IEnumerable<AnalysisExportColumnSpecification> columns)
         {
             IEnumerable<string> strings = columns.Select(column => column.DisplayName + (column.Unit.Length > 0 ? $", {column.Unit}" : ""));
-            osw.WriteLine(string.Join("\t", strings));
+            osw.WriteLine(string.Join("\t", strings.ToArray()));
         }
 
         public void WriteAllSeriesToStream(StreamWriter osw) => WriteAllSeriesToStream(osw, AnalysisExportColumnSpecification.DefaultSet);
@@ -143,7 +143,7 @@ namespace NTP3
                 {
                     int k1 = k;
                     IEnumerable<string> strings = columns.Select(column => AnalysisResultsFormatter.Format(analysisResultsArray[k1], indentationSeriesArray[analysisResultsArray[k1].SeriesNo], column.Column));
-                    osw.WriteLine(string.Join("\t", strings));
+                    osw.WriteLine(string.Join("\t", strings.ToArray()));
                 }
             }
         }
@@ -158,7 +158,7 @@ namespace NTP3
                 if (analysisResultsArray[k].SeriesNo == seriesNo)
                 {
                     IEnumerable<string> strings = columns.Select(column => AnalysisResultsFormatter.Format(analysisResultsArray[k], indentationSeriesArray[seriesNo], column.Column));
-                    osw.WriteLine(string.Join("\t", strings));
+                    osw.WriteLine(string.Join("\t", strings.ToArray()));
                 }
             }
         }
@@ -195,7 +195,7 @@ namespace NTP3
             AnalysisResultRecord stdev = analysisResultsArray[sk];
             stdev.Result = (tmp / (num - 1)).Sqrt();
             IEnumerable<string> strings = columns.Select(column => column.AverageOnly ? AnalysisResultsFormatter.Format(stdev, indentationSeriesArray[seriesNo], column.Column) : AnalysisResultsFormatter.Format(analysisResultsArray[sk], indentationSeriesArray[seriesNo], column.Column));
-            osw.WriteLine(string.Join("\t", strings));
+            osw.WriteLine(string.Join("\t", strings.ToArray()));
         }
 
         private static void ReadIndentationSeries(string path, string seriesName, ref IndentationSeriesRecord rec)

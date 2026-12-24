@@ -1,12 +1,16 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFrameworks>net35;netstandard2.0</TargetFrameworks>
     <Version>1.0</Version>
     <Product>NTP3</Product>
     <Copyright>Copyright © 2023 boris.mitrin@gmail.com</Copyright>
     <Company>http://ice-beam.pp.ru/</Company>
     <Authors>boris.mitrin@gmail.com</Authors>
   </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net35'">
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
 
 </Project>
