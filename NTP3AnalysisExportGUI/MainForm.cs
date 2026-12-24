@@ -258,6 +258,33 @@ namespace NTP3AnalysisExportGUI
             }
         }
 
+        private void btnAbout_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                string message =
+                    "NTP3 Analysis Export, version " + Application.ProductVersion + "\n" +
+                    "Copyright (C) 2020-2026 boris.mitrin@gmail.com\n\n" +
+                    "This program is free software: you can redistribute it and/or modify it " +
+                    "under the terms of the GNU General Public License as published by the " +
+                    "Free Software Foundation, either version 3 of the License, or (at your option) " +
+                    "any later version.\n\n" +
+                    "This program is distributed in the hope that it will be useful, but " +
+                    "WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY " +
+                    "or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License " +
+                    "for more details.\n\n" +
+                    "The NTP3DI and NTP3Utils libraries included in this program are licensed " +
+                    "under the MIT License.\n\n" +
+                    "The full license texts are in the LICENSE file supplied with this program.\n\n" +
+                    "Source code: https://github.com/ice-beam/NTP3";
+                MessageBox.Show(this, message, "About NTP3 Analysis Export", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                HandleException(ex, "showing the About information");
+            }
+        }
+
         private bool ReadPath(out string path)
         {
             path = !optExportToSamePath.Checked ? txtExportPath.Text : txtInputPath.Text;

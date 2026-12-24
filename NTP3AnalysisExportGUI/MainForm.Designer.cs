@@ -52,6 +52,7 @@ namespace NTP3AnalysisExportGUI
             this.btnExportInd = new System.Windows.Forms.Button();
             this.btnExportAvg = new System.Windows.Forms.Button();
             this.btnQuit = new System.Windows.Forms.Button();
+            this.btnAbout = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.optExportToSamePath = new System.Windows.Forms.RadioButton();
             this.optExportToAnotherPath = new System.Windows.Forms.RadioButton();
@@ -170,6 +171,18 @@ namespace NTP3AnalysisExportGUI
             this.btnQuit.UseVisualStyleBackColor = true;
             this.btnQuit.Click += new System.EventHandler(this.btnQuit_Click);
             // 
+            // btnAbout
+            // 
+            this.btnAbout.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAbout.Location = new System.Drawing.Point(621, 435);
+            this.btnAbout.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.btnAbout.Name = "btnAbout";
+            this.btnAbout.Size = new System.Drawing.Size(112, 35);
+            this.btnAbout.TabIndex = 17;
+            this.btnAbout.Text = "Ab&out...";
+            this.btnAbout.UseVisualStyleBackColor = true;
+            this.btnAbout.Click += new System.EventHandler(this.btnAbout_Click);
+            // 
             // label3
             // 
             this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
@@ -236,7 +249,7 @@ namespace NTP3AnalysisExportGUI
             // 
             this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(454, 442);
+            this.label4.Location = new System.Drawing.Point(336, 442);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(274, 20);
@@ -475,10 +488,10 @@ namespace NTP3AnalysisExportGUI
             this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsProgressBarLabel,
             this.tsProgressBar});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 486);
+            this.statusStrip1.Location = new System.Drawing.Point(0, 496);
             this.statusStrip1.Name = "statusStrip1";
             this.statusStrip1.Padding = new System.Windows.Forms.Padding(2, 0, 21, 0);
-            this.statusStrip1.Size = new System.Drawing.Size(870, 32);
+            this.statusStrip1.Size = new System.Drawing.Size(870, 22);
             this.statusStrip1.TabIndex = 16;
             this.statusStrip1.Text = "statusStrip1";
             // 
@@ -509,6 +522,7 @@ namespace NTP3AnalysisExportGUI
             this.Controls.Add(this.optExportToSamePath);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.btnQuit);
+            this.Controls.Add(this.btnAbout);
             this.Controls.Add(this.btnExportAvg);
             this.Controls.Add(this.btnExportInd);
             this.Controls.Add(this.chkRecursive);
@@ -546,6 +560,7 @@ namespace NTP3AnalysisExportGUI
         private System.Windows.Forms.Button btnExportInd;
         private System.Windows.Forms.Button btnExportAvg;
         private System.Windows.Forms.Button btnQuit;
+        private System.Windows.Forms.Button btnAbout;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.RadioButton optExportToSamePath;
         private System.Windows.Forms.RadioButton optExportToAnotherPath;
