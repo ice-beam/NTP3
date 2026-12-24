@@ -1,6 +1,6 @@
 ﻿/*
     This file is part of NTP3
-    Copyright (C) 2020-2023 boris.mitrin@gmail.com
+    Copyright (C) 2020-2026 boris.mitrin@gmail.com
 
     NTP3 is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -293,7 +293,7 @@ namespace NTP3AnalysisExportGUI
                 if (!ReadPath(out path))
                     return;
                 string str = path + "analysis.txt";
-                IReadOnlyList<AnalysisExportColumnSpecification> columns = lstFieldsInd.CheckedItems.Cast<AnalysisExportColumnSpecification>().ToList();
+                IList<AnalysisExportColumnSpecification> columns = lstFieldsInd.CheckedItems.Cast<AnalysisExportColumnSpecification>().ToList();
                 using (FileStream fileStream = new FileStream(str, FileMode.Create))
                 {
                     using (StreamWriter osw = new StreamWriter(fileStream))
@@ -349,7 +349,7 @@ namespace NTP3AnalysisExportGUI
                 if (!ReadPath(out path))
                     return;
                 string str = path + "analysis.avg.txt";
-                IReadOnlyList<AnalysisExportColumnSpecification> columns = lstFieldsAvg.CheckedItems.Cast<AnalysisExportColumnSpecification>().ToList();
+                IList<AnalysisExportColumnSpecification> columns = lstFieldsAvg.CheckedItems.Cast<AnalysisExportColumnSpecification>().ToList();
                 using (FileStream fileStream = new FileStream(str, FileMode.Create))
                 {
                     using (StreamWriter osw = new StreamWriter(fileStream))
@@ -460,10 +460,10 @@ namespace NTP3AnalysisExportGUI
             settings.ExportPath = txtExportPath.Text;
             settings.HideSampleNameFromSeriesName = chkHideSampleNameFromSeriesName.Checked;
             settings.ExportOnlyLastModified = chkExportOnlyLastModified.Checked;
-            settings.ExportFieldsIndOrder = string.Join(",", ExtractSpecificiationNames(lstFieldsInd.Items));
-            settings.ExportFieldsIndSelected = string.Join(",", ExtractSpecificiationNames(lstFieldsInd.CheckedItems));
-            settings.ExportFieldsAvgOrder = string.Join(",", ExtractSpecificiationNames(lstFieldsAvg.Items));
-            settings.ExportFieldsAvgSelected = string.Join(",", ExtractSpecificiationNames(lstFieldsAvg.CheckedItems));
+            settings.ExportFieldsIndOrder = string.Join(",", ExtractSpecificiationNames(lstFieldsInd.Items).ToArray());
+            settings.ExportFieldsIndSelected = string.Join(",", ExtractSpecificiationNames(lstFieldsInd.CheckedItems).ToArray());
+            settings.ExportFieldsAvgOrder = string.Join(",", ExtractSpecificiationNames(lstFieldsAvg.Items).ToArray());
+            settings.ExportFieldsAvgSelected = string.Join(",", ExtractSpecificiationNames(lstFieldsAvg.CheckedItems).ToArray());
             settings.WindowLocaton = GuiUtils.PointToPairString(Location);
             settings.WindowSize = GuiUtils.PointToPairString(Size);
             settings.Save();
