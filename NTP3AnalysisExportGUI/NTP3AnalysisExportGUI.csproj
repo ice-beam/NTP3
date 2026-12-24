@@ -100,6 +100,10 @@
       <Name>NTP3Utils</Name>
     </ProjectReference>
   </ItemGroup>
+  <ItemGroup>
+    <!-- Build-time tool that merges the referenced libraries into the executable (Release only) -->
+    <PackageReference Include="ILRepack" Version="2.0.49" GeneratePathProperty="true" PrivateAssets="all" ExcludeAssets="all" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!--
     Release builds: write a combined LICENSE file next to the executable.
@@ -125,5 +129,38 @@
     <ItemGroup>
       <FileWrites Include="$(ReleaseLicenseFile)" />
     </ItemGroup>
+  </Target>
+  <!--
+    Release builds: merge the referenced libraries (NTP3DI, NTP3Library, NTP3Utils)
+    into the executable with ILRepack, so the release consists of a single .exe.
+    The merge reads the freshly compiled executable from obj\ and the libraries from
+    their own projects' output, writes the result to obj\...\ILRepack\, copies it over
+    the executable in the output folder, then removes the separate library files there.
+  -->
+  <PropertyGroup>
+    <ILRepackOutputFile>$(ProjectDir)$(IntermediateOutputPath)ILRepack\$(TargetFileName)</ILRepackOutputFile>
+  </PropertyGroup>
+  <Target Name="_PrepareILRepack" Condition=" '$(Configuration)' == 'Release' ">
+    <ItemGroup>
+      <_ILRepackInput Include="@(ReferenceCopyLocalPaths)" Condition=" '%(Extension)' == '.dll' " />
+      <!-- Folders of the framework assemblies the merged libraries reference -->
+      <_ILRepackLibDir Include="@(ReferencePath->'%(RootDir)%(Directory).')" Condition=" '%(ReferencePath.CopyLocal)' != 'true' " />
+    </ItemGroup>
+    <RemoveDuplicates Inputs="@(_ILRepackLibDir)">
+      <Output TaskParameter="Filtered" ItemName="_ILRepackLibDirUnique" />
+    </RemoveDuplicates>
+  </Target>
+  <Target Name="ILRepackMerge" AfterTargets="CopyFilesToOutputDirectory" DependsOnTargets="_PrepareILRepack" Condition=" '$(Configuration)' == 'Release' " Inputs="@(IntermediateAssembly);@(_ILRepackInput);$(MSBuildProjectFullPath)" Outputs="$(ILRepackOutputFile)">
+    <Error Condition="!Exists('$(PkgILRepack)\tools\ILRepack.exe')" Text="ILRepack was not found. Restore NuGet packages (msbuild -restore) before building." />
+    <MakeDir Directories="$([System.IO.Path]::GetDirectoryName('$(ILRepackOutputFile)'))" />
+    <Exec Command="&quot;$(PkgILRepack)\tools\ILRepack.exe&quot; /ndebug /out:&quot;$(ILRepackOutputFile)&quot; @(_ILRepackLibDirUnique->'/lib:&quot;%(Identity)&quot;', ' ') &quot;@(IntermediateAssembly->'%(FullPath)')&quot; @(_ILRepackInput->'&quot;%(FullPath)&quot;', ' ')" StandardOutputImportance="low" />
+    <ItemGroup>
+      <FileWrites Include="$(ILRepackOutputFile)" />
+    </ItemGroup>
+  </Target>
+  <Target Name="ILRepackCopyToOutput" AfterTargets="ILRepackMerge" Condition=" '$(Configuration)' == 'Release' ">
+    <Copy SourceFiles="$(ILRepackOutputFile)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <Delete Files="@(_ILRepackInput->'$(OutDir)%(DestinationSubDirectory)%(Filename)%(Extension)')" />
+    <Message Importance="high" Text="$(MSBuildProjectName) -> $(ProjectDir)$(OutDir)$(TargetFileName) (merged with @(_ILRepackInput->'%(Filename)', ', '))" />
   </Target>
 </Project>
