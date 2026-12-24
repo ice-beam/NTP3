@@ -236,12 +236,12 @@ namespace NTP3AnalysisExportGUI
             // 
             this.label4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(500, 443);
+            this.label4.Location = new System.Drawing.Point(454, 442);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(233, 20);
+            this.label4.Size = new System.Drawing.Size(274, 20);
             this.label4.TabIndex = 14;
-            this.label4.Text = "(C)2026 boris.mitrin@gmail.com";
+            this.label4.Text = "(C)2020-2026 boris.mitrin@gmail.com";
             // 
             // tabControlMain
             // 
