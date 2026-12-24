@@ -98,4 +98,29 @@
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!--
+    Release builds: write a combined LICENSE file next to the executable.
+    It contains the GPLv3 text (this program and NTP3Library) followed by the
+    MIT notices of NTP3DI and NTP3Utils, read from the LICENSE file of each project.
+  -->
+  <PropertyGroup>
+    <GplLicenseFile>$(MSBuildProjectDirectory)\LICENSE</GplLicenseFile>
+    <NTP3DILicenseFile>$(MSBuildProjectDirectory)\..\NTP3DI\LICENSE</NTP3DILicenseFile>
+    <NTP3UtilsLicenseFile>$(MSBuildProjectDirectory)\..\NTP3Utils\LICENSE</NTP3UtilsLicenseFile>
+    <ReleaseLicenseFile>$(OutDir)LICENSE</ReleaseLicenseFile>
+  </PropertyGroup>
+  <Target Name="WriteReleaseLicense" AfterTargets="CopyFilesToOutputDirectory" Condition=" '$(Configuration)' == 'Release' " Inputs="$(GplLicenseFile);$(NTP3DILicenseFile);$(NTP3UtilsLicenseFile);$(MSBuildProjectFullPath)" Outputs="$(ReleaseLicenseFile)">
+    <PropertyGroup>
+      <_Nl>%0D%0A</_Nl>
+      <_Separator>$(_Nl)$(_Nl)==============================================================================$(_Nl)$(_Nl)</_Separator>
+      <_ReleaseLicenseText>NTP3 Analysis Export GUI$(_Nl)$(_Nl)This program is licensed under the GNU General Public License version 3$(_Nl)or (at your option) any later version. The full license text follows.$(_Nl)$(_Nl)The complete source code of this program is available on GitHub:$(_Nl)https://github.com/ice-beam/NTP3$(_Nl)$(_Nl)It includes the NTP3DI and NTP3Utils libraries, which are licensed under$(_Nl)the MIT License. Their copyright and permission notices are reproduced$(_Nl)at the end of this file.</_ReleaseLicenseText>
+      <_ReleaseLicenseText>$(_ReleaseLicenseText)$(_Separator)$([MSBuild]::Escape($([System.IO.File]::ReadAllText('$(GplLicenseFile)').TrimEnd())))</_ReleaseLicenseText>
+      <_ReleaseLicenseText>$(_ReleaseLicenseText)$(_Separator)NTP3DI library - The MIT License$(_Nl)$(_Nl)$([MSBuild]::Escape($([System.IO.File]::ReadAllText('$(NTP3DILicenseFile)').TrimEnd())))</_ReleaseLicenseText>
+      <_ReleaseLicenseText>$(_ReleaseLicenseText)$(_Separator)NTP3Utils library - The MIT License$(_Nl)$(_Nl)$([MSBuild]::Escape($([System.IO.File]::ReadAllText('$(NTP3UtilsLicenseFile)').TrimEnd())))</_ReleaseLicenseText>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(ReleaseLicenseFile)" Lines="$(_ReleaseLicenseText)" Overwrite="true" Encoding="utf-8" />
+    <ItemGroup>
+      <FileWrites Include="$(ReleaseLicenseFile)" />
+    </ItemGroup>
+  </Target>
 </Project>
