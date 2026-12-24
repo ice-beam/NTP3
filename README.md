@@ -2,7 +2,7 @@
 
 .NET library and Windows app to read nanoindentation analysis details from .idr files.
 
-Description and releases: https://ice-beam.pp.ru/en/ntp3-en/
+Description and releases: https://ice-beam.dev/en/ntp3-en/
 
 ## License ##
 

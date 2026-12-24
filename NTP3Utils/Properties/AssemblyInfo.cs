@@ -1,6 +1,6 @@
 ﻿/*
     NTP3Utils
-    Copyright (C) 2020-2023 boris.mitrin@gmail.com
+    Copyright (C) 2020-2026 boris.mitrin@gmail.com
 
     Permission is hereby granted, free of charge, to any person obtaining
     a copy of this software and associated documentation files 
@@ -31,9 +31,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("NTP3Utils")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("http://ice-beam.pp.ru/")]
+[assembly: AssemblyCompany("http://ice-beam.dev/")]
 [assembly: AssemblyProduct("NTP3Utils")]
-[assembly: AssemblyCopyright("Copyright © 2023 boris.mitrin@gmail.com")]
+[assembly: AssemblyCopyright("Copyright © 2026 boris.mitrin@gmail.com")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -55,5 +55,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("1.1.0.5")]
-[assembly: AssemblyFileVersion("1.1.0.5")]
+[assembly: AssemblyVersion("1.1.0.6")]
+[assembly: AssemblyFileVersion("1.1.0.6")]

@@ -7,7 +7,7 @@
     <OutputType>WinExe</OutputType>
     <AssemblyName>NTP3AnalysisExportGUI</AssemblyName>
     <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
-    <ApplicationVersion>1.1.0.4</ApplicationVersion>
+    <ApplicationVersion>1.1.0.6</ApplicationVersion>
     <FileAlignment>512</FileAlignment>
     <RootNamespace>NTP3AnalysisExportGUI</RootNamespace>
   </PropertyGroup>

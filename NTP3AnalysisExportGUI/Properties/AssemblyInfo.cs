@@ -1,6 +1,6 @@
 ﻿/*
     This file is part of NTP3
-    Copyright (C) 2020-2023 boris.mitrin@gmail.com
+    Copyright (C) 2020-2026 boris.mitrin@gmail.com
 
     NTP3 is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -25,9 +25,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("NTP3AnalysisExportGUI")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("http://ice-beam.pp.ru/")]
+[assembly: AssemblyCompany("http://ice-beam.dev/")]
 [assembly: AssemblyProduct("NTP3AnalysisExportGUI")]
-[assembly: AssemblyCopyright("Copyright © 2023 boris.mitrin@gmail.com")]
+[assembly: AssemblyCopyright("Copyright © 2026 boris.mitrin@gmail.com")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -49,5 +49,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("1.1.0.5")]
-[assembly: AssemblyFileVersion("1.1.0.5")]
+[assembly: AssemblyVersion("1.1.0.6")]
+[assembly: AssemblyFileVersion("1.1.0.6")]

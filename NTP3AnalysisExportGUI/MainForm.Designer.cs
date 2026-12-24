@@ -1,6 +1,6 @@
 ﻿/*
     This file is part of NTP3
-    Copyright (C) 2020-2023 boris.mitrin@gmail.com
+    Copyright (C) 2020-2026 boris.mitrin@gmail.com
 
     NTP3 is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -241,7 +241,7 @@ namespace NTP3AnalysisExportGUI
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(233, 20);
             this.label4.TabIndex = 14;
-            this.label4.Text = "(C)2023 boris.mitrin@gmail.com";
+            this.label4.Text = "(C)2026 boris.mitrin@gmail.com";
             // 
             // tabControlMain
             // 
