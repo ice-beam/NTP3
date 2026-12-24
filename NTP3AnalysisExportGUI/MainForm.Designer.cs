@@ -142,7 +142,7 @@ namespace NTP3AnalysisExportGUI
             this.btnExportInd.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnExportInd.Name = "btnExportInd";
             this.btnExportInd.Size = new System.Drawing.Size(112, 35);
-            this.btnExportInd.TabIndex = 6;
+            this.btnExportInd.TabIndex = 10;
             this.btnExportInd.Text = "&Export";
             this.btnExportInd.UseVisualStyleBackColor = true;
             this.btnExportInd.Click += new System.EventHandler(this.btnExportInd_Click);
@@ -154,7 +154,7 @@ namespace NTP3AnalysisExportGUI
             this.btnExportAvg.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnExportAvg.Name = "btnExportAvg";
             this.btnExportAvg.Size = new System.Drawing.Size(152, 35);
-            this.btnExportAvg.TabIndex = 7;
+            this.btnExportAvg.TabIndex = 11;
             this.btnExportAvg.Text = "Export &average";
             this.btnExportAvg.UseVisualStyleBackColor = true;
             this.btnExportAvg.Click += new System.EventHandler(this.btnExportAvg_Click);
@@ -166,7 +166,7 @@ namespace NTP3AnalysisExportGUI
             this.btnQuit.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnQuit.Name = "btnQuit";
             this.btnQuit.Size = new System.Drawing.Size(112, 35);
-            this.btnQuit.TabIndex = 8;
+            this.btnQuit.TabIndex = 14;
             this.btnQuit.Text = "&Quit";
             this.btnQuit.UseVisualStyleBackColor = true;
             this.btnQuit.Click += new System.EventHandler(this.btnQuit_Click);
@@ -178,7 +178,7 @@ namespace NTP3AnalysisExportGUI
             this.btnAbout.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnAbout.Name = "btnAbout";
             this.btnAbout.Size = new System.Drawing.Size(112, 35);
-            this.btnAbout.TabIndex = 17;
+            this.btnAbout.TabIndex = 13;
             this.btnAbout.Text = "Ab&out...";
             this.btnAbout.UseVisualStyleBackColor = true;
             this.btnAbout.Click += new System.EventHandler(this.btnAbout_Click);
@@ -192,7 +192,7 @@ namespace NTP3AnalysisExportGUI
             this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(77, 20);
-            this.label3.TabIndex = 9;
+            this.label3.TabIndex = 5;
             this.label3.Text = "Export to:";
             // 
             // optExportToSamePath
@@ -204,7 +204,7 @@ namespace NTP3AnalysisExportGUI
             this.optExportToSamePath.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.optExportToSamePath.Name = "optExportToSamePath";
             this.optExportToSamePath.Size = new System.Drawing.Size(109, 24);
-            this.optExportToSamePath.TabIndex = 10;
+            this.optExportToSamePath.TabIndex = 6;
             this.optExportToSamePath.TabStop = true;
             this.optExportToSamePath.Text = "same path";
             this.optExportToSamePath.UseVisualStyleBackColor = true;
@@ -218,7 +218,7 @@ namespace NTP3AnalysisExportGUI
             this.optExportToAnotherPath.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.optExportToAnotherPath.Name = "optExportToAnotherPath";
             this.optExportToAnotherPath.Size = new System.Drawing.Size(71, 24);
-            this.optExportToAnotherPath.TabIndex = 11;
+            this.optExportToAnotherPath.TabIndex = 7;
             this.optExportToAnotherPath.TabStop = true;
             this.optExportToAnotherPath.Text = "other";
             this.optExportToAnotherPath.UseVisualStyleBackColor = true;
@@ -230,7 +230,7 @@ namespace NTP3AnalysisExportGUI
             this.btnExportBrowse.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnExportBrowse.Name = "btnExportBrowse";
             this.btnExportBrowse.Size = new System.Drawing.Size(112, 35);
-            this.btnExportBrowse.TabIndex = 12;
+            this.btnExportBrowse.TabIndex = 9;
             this.btnExportBrowse.Text = "&Browse...";
             this.btnExportBrowse.UseVisualStyleBackColor = true;
             this.btnExportBrowse.Click += new System.EventHandler(this.btnExportBrowse_Click);
@@ -243,7 +243,7 @@ namespace NTP3AnalysisExportGUI
             this.txtExportPath.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.txtExportPath.Name = "txtExportPath";
             this.txtExportPath.Size = new System.Drawing.Size(422, 26);
-            this.txtExportPath.TabIndex = 13;
+            this.txtExportPath.TabIndex = 8;
             // 
             // label4
             // 
@@ -253,7 +253,7 @@ namespace NTP3AnalysisExportGUI
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(274, 20);
-            this.label4.TabIndex = 14;
+            this.label4.TabIndex = 12;
             this.label4.Text = "(C)2020-2026 boris.mitrin@gmail.com";
             // 
             // tabControlMain
@@ -269,7 +269,7 @@ namespace NTP3AnalysisExportGUI
             this.tabControlMain.Name = "tabControlMain";
             this.tabControlMain.SelectedIndex = 0;
             this.tabControlMain.Size = new System.Drawing.Size(834, 323);
-            this.tabControlMain.TabIndex = 15;
+            this.tabControlMain.TabIndex = 4;
             this.tabControlMain.TabIndexChanged += new System.EventHandler(this.tabControlMain_TabIndexChanged);
             // 
             // tabExperiments
@@ -297,7 +297,7 @@ namespace NTP3AnalysisExportGUI
             this.lstSeries.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.lstSeries.Name = "lstSeries";
             this.lstSeries.Size = new System.Drawing.Size(802, 262);
-            this.lstSeries.TabIndex = 6;
+            this.lstSeries.TabIndex = 0;
             this.lstSeries.UseCompatibleStateImageBehavior = false;
             this.lstSeries.View = System.Windows.Forms.View.Details;
             this.lstSeries.ColumnClick += new System.Windows.Forms.ColumnClickEventHandler(this.lstSeries_ColumnClick);
@@ -311,7 +311,7 @@ namespace NTP3AnalysisExportGUI
             this.tabDisplaySettings.Name = "tabDisplaySettings";
             this.tabDisplaySettings.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.tabDisplaySettings.Size = new System.Drawing.Size(826, 290);
-            this.tabDisplaySettings.TabIndex = 2;
+            this.tabDisplaySettings.TabIndex = 1;
             this.tabDisplaySettings.Text = "Display settings";
             this.tabDisplaySettings.UseVisualStyleBackColor = true;
             // 
@@ -322,7 +322,7 @@ namespace NTP3AnalysisExportGUI
             this.chkHideSampleNameFromSeriesName.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.chkHideSampleNameFromSeriesName.Name = "chkHideSampleNameFromSeriesName";
             this.chkHideSampleNameFromSeriesName.Size = new System.Drawing.Size(293, 24);
-            this.chkHideSampleNameFromSeriesName.TabIndex = 1;
+            this.chkHideSampleNameFromSeriesName.TabIndex = 0;
             this.chkHideSampleNameFromSeriesName.Text = "Hide sample name from series name";
             this.chkHideSampleNameFromSeriesName.UseVisualStyleBackColor = true;
             // 
@@ -342,7 +342,7 @@ namespace NTP3AnalysisExportGUI
             this.tabExportSettings.Name = "tabExportSettings";
             this.tabExportSettings.Padding = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.tabExportSettings.Size = new System.Drawing.Size(826, 290);
-            this.tabExportSettings.TabIndex = 1;
+            this.tabExportSettings.TabIndex = 2;
             this.tabExportSettings.Text = "Export settings";
             this.tabExportSettings.UseVisualStyleBackColor = true;
             // 
@@ -353,7 +353,7 @@ namespace NTP3AnalysisExportGUI
             this.chkExportOnlyLastModified.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.chkExportOnlyLastModified.Name = "chkExportOnlyLastModified";
             this.chkExportOnlyLastModified.Size = new System.Drawing.Size(206, 24);
-            this.chkExportOnlyLastModified.TabIndex = 9;
+            this.chkExportOnlyLastModified.TabIndex = 0;
             this.chkExportOnlyLastModified.Text = "Export only last modified";
             this.chkExportOnlyLastModified.UseVisualStyleBackColor = true;
             // 
@@ -364,7 +364,7 @@ namespace NTP3AnalysisExportGUI
             this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(146, 20);
-            this.label5.TabIndex = 8;
+            this.label5.TabIndex = 5;
             this.label5.Text = "Columns (average):";
             // 
             // btnFieldAvgDown
@@ -373,7 +373,7 @@ namespace NTP3AnalysisExportGUI
             this.btnFieldAvgDown.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnFieldAvgDown.Name = "btnFieldAvgDown";
             this.btnFieldAvgDown.Size = new System.Drawing.Size(112, 35);
-            this.btnFieldAvgDown.TabIndex = 7;
+            this.btnFieldAvgDown.TabIndex = 8;
             this.btnFieldAvgDown.Text = "Move dow&n";
             this.btnFieldAvgDown.UseVisualStyleBackColor = true;
             this.btnFieldAvgDown.Click += new System.EventHandler(this.btnFieldAvgDown_Click);
@@ -384,7 +384,7 @@ namespace NTP3AnalysisExportGUI
             this.btnFieldAvgUp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnFieldAvgUp.Name = "btnFieldAvgUp";
             this.btnFieldAvgUp.Size = new System.Drawing.Size(112, 35);
-            this.btnFieldAvgUp.TabIndex = 6;
+            this.btnFieldAvgUp.TabIndex = 7;
             this.btnFieldAvgUp.Text = "Move u&p";
             this.btnFieldAvgUp.UseVisualStyleBackColor = true;
             this.btnFieldAvgUp.Click += new System.EventHandler(this.btnFieldAvgUp_Click);
@@ -398,7 +398,7 @@ namespace NTP3AnalysisExportGUI
             this.lstFieldsAvg.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.lstFieldsAvg.Name = "lstFieldsAvg";
             this.lstFieldsAvg.Size = new System.Drawing.Size(283, 211);
-            this.lstFieldsAvg.TabIndex = 5;
+            this.lstFieldsAvg.TabIndex = 6;
             // 
             // label2
             // 
@@ -407,7 +407,7 @@ namespace NTP3AnalysisExportGUI
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(203, 20);
-            this.label2.TabIndex = 4;
+            this.label2.TabIndex = 1;
             this.label2.Text = "Columns (invididual curves):";
             // 
             // btnFieldIndDown
@@ -416,7 +416,7 @@ namespace NTP3AnalysisExportGUI
             this.btnFieldIndDown.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnFieldIndDown.Name = "btnFieldIndDown";
             this.btnFieldIndDown.Size = new System.Drawing.Size(112, 35);
-            this.btnFieldIndDown.TabIndex = 3;
+            this.btnFieldIndDown.TabIndex = 4;
             this.btnFieldIndDown.Text = "Move &down";
             this.btnFieldIndDown.UseVisualStyleBackColor = true;
             this.btnFieldIndDown.Click += new System.EventHandler(this.btnFieldIndDown_Click);
@@ -427,7 +427,7 @@ namespace NTP3AnalysisExportGUI
             this.btnFieldIndUp.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.btnFieldIndUp.Name = "btnFieldIndUp";
             this.btnFieldIndUp.Size = new System.Drawing.Size(112, 35);
-            this.btnFieldIndUp.TabIndex = 2;
+            this.btnFieldIndUp.TabIndex = 3;
             this.btnFieldIndUp.Text = "Move &up";
             this.btnFieldIndUp.UseVisualStyleBackColor = true;
             this.btnFieldIndUp.Click += new System.EventHandler(this.btnFieldIndUp_Click);
@@ -441,7 +441,7 @@ namespace NTP3AnalysisExportGUI
             this.lstFieldsInd.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.lstFieldsInd.Name = "lstFieldsInd";
             this.lstFieldsInd.Size = new System.Drawing.Size(268, 211);
-            this.lstFieldsInd.TabIndex = 1;
+            this.lstFieldsInd.TabIndex = 2;
             // 
             // contextMenuStrip1
             // 
@@ -488,11 +488,11 @@ namespace NTP3AnalysisExportGUI
             this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsProgressBarLabel,
             this.tsProgressBar});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 496);
+            this.statusStrip1.Location = new System.Drawing.Point(0, 486);
             this.statusStrip1.Name = "statusStrip1";
             this.statusStrip1.Padding = new System.Windows.Forms.Padding(2, 0, 21, 0);
-            this.statusStrip1.Size = new System.Drawing.Size(870, 22);
-            this.statusStrip1.TabIndex = 16;
+            this.statusStrip1.Size = new System.Drawing.Size(870, 32);
+            this.statusStrip1.TabIndex = 15;
             this.statusStrip1.Text = "statusStrip1";
             // 
             // tsProgressBarLabel
